@@ -110,11 +110,3 @@ This shell does not redraw a full-screen UI or implement persistent history.
 
 Compiled binaries and trial files are not included in the source archive.
 
-## Reference and provenance
-
-Project started from studying the GeeksforGeeks tutorial:
-https://www.geeksforgeeks.org/c/making-linux-shell-c/
-
-This expanded implementation and its tests were developed with AI assistance.
-Understand and modify the implementation before presenting it as your project;
-claim only features and measurements you have verified.
